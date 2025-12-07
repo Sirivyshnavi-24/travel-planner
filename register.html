@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Register — SkyTrip</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="auth-page">
+  <header class="nav">
+    <div class="container nav-inner">
+      <div class="brand">SkyTrip</div>
+    </div>
+  </header>
+
+  <main class="container auth-container">
+    <div class="auth-card">
+      <h2>Create your account</h2>
+      <p>Sign up to save itineraries and access exclusive deals.</p>
+
+      <form id="registerForm">
+        <label>Full name</label>
+        <input id="regName" type="text" required placeholder="Your name" />
+
+        <label>Email</label>
+        <input id="regEmail" type="email" required placeholder="you@example.com" />
+
+        <label>Phone (optional)</label>
+        <input id="regPhone" type="tel" placeholder="+91 98765 43210" />
+
+        <label>Password</label>
+        <div class="password-field">
+          <input id="regPassword" type="password" required placeholder="Create password" />
+          <button type="button" class="show-btn" id="toggleRegPw">Show</button>
+        </div>
+
+        <label>Confirm password</label>
+        <input id="regConfirm" type="password" required placeholder="Confirm password" />
+
+        <button class="btn" type="submit">Create Account</button>
+        <p class="muted">Already have an account? <a href="login.html">Login</a></p>
+
+        <p id="regMsg" class="form-msg"></p>
+      </form>
+    </div>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

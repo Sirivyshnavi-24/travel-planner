@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dashboard — SkyTrip</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <div class="brand">SkyTrip</div>
+      <nav class="menu">
+        <a href="index.html">Home</a>
+        <a href="plan.html">Plan Trip</a>
+      </nav>
+      <div class="auth-buttons">
+        <button class="btn-outline" id="logoutBtn">Logout</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container dashboard">
+    <h1 id="welcomeUser">Welcome</h1>
+    <p id="userGreeting">Manage your saved itineraries and start a new trip.</p>
+
+    <div class="dash-actions">
+      <a class="btn" href="plan.html">Plan New Trip</a>
+      <button class="small-btn" id="viewSaved">My Saved Trips</button>
+    </div>
+
+    <section id="savedList" class="saved-list" style="display:none;">
+      <h3>Saved trips</h3>
+      <div id="tripCards"></div>
+    </section>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

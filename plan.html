@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Plan Your Trip — SkyTrip</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <div class="brand">SkyTrip</div>
+      <nav class="menu">
+        <a href="index.html">Home</a>
+        <a href="plan.html" class="active">Plan Trip</a>
+      </nav>
+      <div class="auth-buttons">
+        <a class="btn-outline" href="login.html">Login</a>
+        <a class="btn" href="register.html">Register</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container plan-page">
+    <h2>Plan Your Trip</h2>
+    <form id="planForm" class="plan-form">
+      <div class="grid-2">
+        <div>
+          <label>From</label>
+          <input id="fromCity" type="text" required placeholder="City or airport" />
+        </div>
+        <div>
+          <label>To</label>
+          <input id="toCity" type="text" required placeholder="Destination city" />
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div>
+          <label>Start date</label>
+          <input id="startDate" type="date" required />
+        </div>
+        <div>
+          <label>End date</label>
+          <input id="endDate" type="date" required />
+        </div>
+      </div>
+
+      <label>Budget (approx)</label>
+      <input id="budget" type="number" placeholder="Total budget in $" />
+
+      <label>Interests</label>
+      <div class="chips">
+        <label><input type="checkbox" name="interest" value="Beaches"> Beaches</label>
+        <label><input type="checkbox" name="interest" value="Adventure"> Adventure</label>
+        <label><input type="checkbox" name="interest" value="Culture"> Culture</label>
+        <label><input type="checkbox" name="interest" value="Food"> Food</label>
+      </div>
+
+      <button class="btn" type="submit">Generate Itinerary</button>
+    </form>
+
+    <section id="itinerary" class="itinerary" style="display:none;">
+      <h3>Your Suggested Itinerary</h3>
+      <div id="itineraryContent"></div>
+      <div class="it-save">
+        <button class="btn" id="saveItinerary">Save to Dashboard</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
